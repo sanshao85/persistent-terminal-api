@@ -1,0 +1,19 @@
+{
+  "name": "persistent-terminal-frontend",
+  "version": "1.0.0",
+  "description": "Web UI for Persistent Terminal API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "terminal",
+    "frontend",
+    "xterm",
+    "web-ui",
+    "terminal-manager"
+  ],
+  "author": "",
+  "license": "ISC"
+}
