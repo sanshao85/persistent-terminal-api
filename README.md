@@ -10,6 +10,8 @@
 
 *Designed to enable AI assistants (Claude, GPT, etc.) to execute long-running commands without blocking*
 
+English | [简体中文](./README.zh-CN.md)
+
 [Features](#features) • [Quick Start](#quick-start) • [API Docs](#api-documentation) • [Web UI](#web-ui) • [Contributing](#contributing)
 
 </div>
